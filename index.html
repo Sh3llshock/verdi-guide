@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f8f9f4">
+<title>Verdi · My Basil</title>
+<meta name="description" content="Verdi plant guide: keep your supermarket basil alive.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%2396b691' d='M12 21V11C12 6 8 4 3 4c0 5 3 8 9 7m0-1c0-4 3-7 9-7 0 5-3 8-9 7'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="phone">
+  <div class="screen">
+
+    <!-- HOME -->
+    <section class="view active" id="view-home" aria-label="Home">
+      <h1 class="title">Verdi</h1>
+      <img class="product" src="basil_box.png" alt="Verdi box with basil" width="175" height="210">
+      <h2 class="plant-name">My Basil</h2>
+
+      <div class="ring-wrap">
+        <svg class="ring" viewBox="0 0 240 240" aria-hidden="true">
+          <circle class="ring-track" cx="120" cy="120" r="108"/>
+          <circle class="ring-glow" id="ringGlow" cx="120" cy="120" r="108"/>
+          <circle class="ring-bar" id="ringBar" cx="120" cy="120" r="108"/>
+        </svg>
+        <div class="ring-label" role="img" aria-label="Growth 78 percent">
+          <span class="ring-cap">Growth</span>
+          <span class="ring-num"><span id="pct">0</span>%</span>
+        </div>
+      </div>
+
+      <div class="stats">
+        <div class="stat"><div class="stat-h">Water</div><div class="stat-s">82% · 12 days left</div></div>
+        <div class="stat"><div class="stat-h">Light</div><div class="stat-s">14h today</div></div>
+        <div class="stat"><div class="stat-h big">Health:<br>Thriving</div></div>
+      </div>
+
+      <button class="harvest" id="harvest" aria-expanded="false" aria-controls="steps">
+        <span class="harvest-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><path d="M12 20v-7M12 13c0-3.5-2.5-5.5-6.5-5.5 0 3.5 2.5 5.5 6.5 5.5zM12 13c0-3.5 2.5-5.5 6.5-5.5 0 3.5-2.5 5.5-6.5 5.5zM12 9.5c-1.6-1.4-1.6-3.6 0-5 1.6 1.4 1.6 3.6 0 5zM5 20h14"/></svg>
+        </span>
+        <span class="harvest-text">Ready to harvest – pick the top leaves</span>
+      </button>
+      <ol class="steps" id="steps">
+        <li><b>Find the top pair.</b> Look for the two newest leaves at the tip of each stem.</li>
+        <li><b>Pinch above a node.</b> Cut just above the next leaf pair, never the big bottom leaves.</li>
+        <li><b>Take a third at most.</b> The plant branches out and grows back bushier in a week.</li>
+      </ol>
+    </section>
+
+    <!-- PLANTS -->
+    <section class="view" id="view-plants" aria-label="Plants">
+      <h1 class="title">Plants</h1>
+      <p class="lede">One €1.99 supermarket pot, split into four. Each one gets its own slot and its own water.</p>
+      <div class="pots">
+        <div class="pot"><div class="pot-img"></div><div class="pot-name">Basil 1</div><div class="pot-meta">Day 18 · 14 cm</div><div class="bar"><i style="--v:82%"></i></div></div>
+        <div class="pot"><div class="pot-img"></div><div class="pot-name">Basil 2</div><div class="pot-meta">Day 18 · 12 cm</div><div class="bar"><i style="--v:76%"></i></div></div>
+        <div class="pot"><div class="pot-img"></div><div class="pot-name">Basil 3</div><div class="pot-meta">Day 18 · 13 cm</div><div class="bar"><i style="--v:79%"></i></div></div>
+        <div class="pot"><div class="pot-img"></div><div class="pot-name">Basil 4</div><div class="pot-meta">Day 18 · 10 cm</div><div class="bar"><i style="--v:68%"></i></div></div>
+      </div>
+      <div class="card tip">
+        <div class="tip-h">Why split the pot?</div>
+        <p>Supermarket pots hold 20+ seedlings fighting for water. Four smaller pots give each plant room for roots, so it lasts months instead of a week.</p>
+      </div>
+    </section>
+
+    <!-- INSIGHTS -->
+    <section class="view" id="view-insights" aria-label="Insights">
+      <h1 class="title">Insights</h1>
+      <p class="lede">Last 7 days</p>
+      <div class="card chart-card">
+        <div class="chart-h"><span>Water level</span><span class="chart-v">82%</span></div>
+        <svg class="chart" viewBox="0 0 300 110" preserveAspectRatio="none" aria-label="Water level falling from 100 to 82 percent over 7 days">
+          <defs><linearGradient id="gw" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#96b691" stop-opacity=".35"/><stop offset="1" stop-color="#96b691" stop-opacity="0"/></linearGradient></defs>
+          <path d="M0 10 L50 14 L100 17 L150 21 L200 24 L250 27 L300 30 L300 110 L0 110Z" fill="url(#gw)"/>
+          <path class="line" d="M0 10 L50 14 L100 17 L150 21 L200 24 L250 27 L300 30" fill="none" stroke="#7fa57a" stroke-width="2.5" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>
+        </svg>
+        <div class="days"><span>M</span><span>T</span><span>W</span><span>T</span><span>F</span><span>S</span><span>S</span></div>
+      </div>
+      <div class="card chart-card">
+        <div class="chart-h"><span>Light per day</span><span class="chart-v">14h</span></div>
+        <div class="bars" aria-label="14 hours of light each day">
+          <i style="--h:100%"></i><i style="--h:100%"></i><i style="--h:100%"></i><i style="--h:100%"></i><i style="--h:100%"></i><i style="--h:100%"></i><i class="today" style="--h:100%"></i>
+        </div>
+        <div class="days"><span>M</span><span>T</span><span>W</span><span>T</span><span>F</span><span>S</span><span>S</span></div>
+      </div>
+      <div class="card tip"><div class="tip-h">Refill in 12 days</div><p>The tank waters from below, so the leaves stay dry and the roots drink what they need.</p></div>
+    </section>
+
+    <!-- SETTINGS -->
+    <section class="view" id="view-settings" aria-label="Settings">
+      <h1 class="title">Settings</h1>
+      <div class="card list">
+        <label class="row"><span>Grow light</span><input type="checkbox" class="sw" checked></label>
+        <label class="row"><span>Sunrise dimming</span><input type="checkbox" class="sw" checked></label>
+        <label class="row"><span>Low-water reminder</span><input type="checkbox" class="sw" checked></label>
+        <label class="row"><span>Harvest reminders</span><input type="checkbox" class="sw"></label>
+        <label class="row"><span>Holiday mode</span><input type="checkbox" class="sw"></label>
+      </div>
+      <div class="card list">
+        <div class="row"><span>Light schedule</span><span class="muted">07:00 – 21:00</span></div>
+        <div class="row"><span>Plant</span><span class="muted">Basil (Genovese)</span></div>
+      </div>
+      <p class="foot">Tap your phone on the box any time to open this page. No app needed.</p>
+    </section>
+
+  </div>
+
+  <nav class="tabs" aria-label="Main">
+    <button class="tab active" data-view="home" aria-current="page">
+      <svg viewBox="0 0 24 24" class="fill"><path d="M3 10.6 12 3l9 7.6V20a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z"/></svg>
+      <span>Home</span>
+    </button>
+    <button class="tab" data-view="plants">
+      <svg viewBox="0 0 24 24"><path d="M12 21v-9M12 12c0-4-3-6.5-8-6.5 0 4 3 6.5 8 6.5zM12 12c0-5 3-8.5 8-8.5 0 5-3 8.5-8 8.5zM6 21h12"/></svg>
+      <span>Plants</span>
+    </button>
+    <button class="tab" data-view="insights">
+      <svg viewBox="0 0 24 24"><rect x="3.5" y="13" width="4" height="8" rx="2"/><rect x="10" y="8" width="4" height="13" rx="2"/><rect x="16.5" y="3" width="4" height="18" rx="2"/></svg>
+      <span>Insights</span>
+    </button>
+    <button class="tab" data-view="settings">
+      <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg>
+      <span>Settings</span>
+    </button>
+  </nav>
+</main>
+<script src="app.js"></script>
+</body>
+</html>
